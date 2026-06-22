@@ -2,13 +2,13 @@
 
 #### Disusun Oleh Kelompok 6:
 
-Muhamad Yusuf - 25552011061
+1. Muhamad Yusuf
 
-Muhammad Akmalu Rizki - [NIM]
+2. Muhammad Akmalu Rizki
 
-Muhamad Ikbar Rifa - 25552011002
+3. Muhamad Ikbar Rifa
 
-Hani Handayani - 25552011282
+4. Hani Handayani
 
 # <center> BAB I: MATERI DASAR REGRESI </center>
 
